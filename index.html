@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>invitación</title>
+
+<style>
+
+/* ===== FONDO ===== */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#dbefff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* ===== SOBRE ===== */
+#inicio{
+    text-align:center;
+    position:relative;
+    cursor:pointer;
+}
+
+#inicio img{
+    width:300px;
+    display:block;
+}
+
+#textoClick{
+    position:absolute;
+    bottom:15px;
+    left:50%;
+    transform:translateX(-50%);
+    
+    background:#fff;
+    color:#7ec8e3;
+    
+    padding:6px 14px;
+    font-size:14px;
+    font-family:Georgia, serif;
+    font-weight:bold;
+
+    border:2px solid #7ec8e3;
+    border-radius:12px;
+}
+
+/* ===== CARTA ===== */
+#carta{
+    display:none;
+    background:white;
+    width:70%;
+    max-width:1000px;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+    overflow-y:auto;
+    max-height:85vh;
+}
+
+/* ===== TÍTULO ===== */
+h1{
+    color:#000;
+    font-style:italic;
+    font-weight:bold;
+    font-family:Georgia, serif;
+    font-size:32px;
+    border-bottom:2px solid #000;
+    display:block;
+    width:fit-content;
+    margin:0 auto 20px auto;
+    text-align:center;
+    padding-bottom:5px;
+}
+
+/* ===== TEXTO ===== */
+p{
+    font-size:18px;
+    line-height:1.7;
+    color:#444;
+    white-space:pre-line;
+    font-family:"Times New Roman", Times, serif;
+    text-align:center;
+}
+
+/* ===== INVITACIÓN ===== */
+
+.tarjeta-invitacion{
+    margin-top:30px;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:center;
+    position:relative;
+}
+
+.icono-sushi{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.sushi-esquina{
+    position:absolute;
+    font-size:28px;
+}
+
+.sushi1{
+    top:10px;
+    left:15px;
+}
+
+.sushi2{
+    bottom:10px;
+    right:15px;
+}
+
+.titulo-invitacion{
+    font-family:Georgia, serif;
+    font-size:26px;
+    font-style:italic;
+}
+
+.linea{
+    width:80%;
+    height:1px;
+    background:#ccc;
+    margin:15px auto;
+}
+
+.invitacion{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.dato{
+    padding:0 20px;
+    min-width:150px;
+}
+
+.dato:not(:last-child){
+    border-right:2px solid #ddd;
+}
+
+.etiqueta{
+    font-size:14px;
+    color:#777;
+    letter-spacing:1px;
+    margin-bottom:5px;
+}
+
+.valor{
+    font-family:"Times New Roman", Times, serif;
+    font-size:18px;
+}
+
+.nota{
+    margin-top:10px;
+    font-style:italic;
+    color:#666;
+}
+
+/* ===== GALERÍA ===== */
+
+.galeria{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.galeria img{
+    width:250px;
+    border-radius:0;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    opacity:0;
+    transform:translateY(15px);
+    transition:all 1s ease;
+}
+
+.galeria img.mostrar{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ===== CORAZONES ===== */
+
+.corazon{
+    position:fixed;
+    pointer-events:none;
+    font-size:16px;
+    color:#ff6f91;
+    animation: desaparecer 0.8s ease-out forwards;
+    z-index:9999;
+}
+
+@keyframes desaparecer{
+    from{opacity:1;}
+    to{opacity:0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SOBRE -->
+<div id="inicio" onclick="abrirCarta()">
+    <img src="sobre.png">
+    <div id="textoClick">Click aquí</div>
+</div>
+
+<!-- CARTA -->
+<div id="carta">
+
+<h1>Invitación </h1>
+
+<p>
+He preparado algo sencillo pero especial para ti.
+Me encantaría compartir contigo una pequeña cena.
+</p>
+
+<div class="tarjeta-invitacion">
+
+<div class="icono-sushi">🍣</div>
+
+<h2 class="titulo-invitacion">Reserva para una cena especial juntitos</h2>
+
+<div class="linea"></div>
+
+<div class="invitacion">
+
+<div class="dato">
+<div class="etiqueta">Para</div>
+<div class="valor">Dos personas</div>
+</div>
+
+<div class="dato">
+<div class="etiqueta">Lugar</div>
+<div class="valor">
+Urb. Ingeniería Mz. E, Lote 27<br>
+Trujillo 13008<br>
+(Frente al Teatro UPAO)
+</div>
+</div>
+
+<div class="dato">
+<div class="etiqueta">Fecha</div>
+<div class="valor">Sábado 14 de Marzo</div>
+</div>
+
+<div class="dato">
+<div class="etiqueta">Hora</div>
+<div class="valor">20:00</div>
+</div>
+
+</div>
+
+<div class="linea"></div>
+
+<p class="nota">Confirmar asistencia</p>
+
+</div>
+
+<div class="galeria">
+<img src="foto1.jpg" class="foto">
+<img src="foto3.jpg" class="foto">
+<img src="foto2.jpg" class="foto">
+</div>
+
+</div>
+
+<script>
+
+/* ABRIR CARTA */
+function abrirCarta(){
+    document.getElementById("inicio").style.display="none";
+    document.getElementById("carta").style.display="block";
+
+    let fotos = document.querySelectorAll(".foto");
+    fotos.forEach((foto, index)=>{
+        setTimeout(()=>{
+            foto.classList.add("mostrar");
+        }, index * 1000);
+    });
+}
+
+/* CORAZONES */
+document.addEventListener("mousemove", function(e){
+    const corazon = document.createElement("span");
+    corazon.className="corazon";
+    corazon.textContent="❤";
+    corazon.style.left=e.clientX+"px";
+    corazon.style.top=e.clientY+"px";
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+        corazon.remove();
+    },800);
+});
+
+</script>
+
+</body>
+</html>
